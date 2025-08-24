@@ -1,0 +1,134 @@
+/* General */
+body {
+  font-family: "Poppins", Arial, sans-serif;
+  margin: 0;
+  background: #0b0c10;
+  color: #f8f8f8;
+  line-height: 1.6;
+}
+
+/* Header */
+.header {
+  background: #1f2833;
+  padding: 20px;
+  text-align: center;
+}
+
+.logo {
+  width: 500px;
+}
+
+.header h1 {
+  margin: 10px 0 0;
+  color: #66fcf1;
+  font-size: 2rem;
+}
+
+/* Menú */
+.menu-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 15px;
+  gap: 20px;
+}
+
+.menu-item {
+  position: relative;
+  padding: 10px 20px;
+  background: #45a29e;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.menu-item:hover {
+  background: #66fcf1;
+}
+
+.submenu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: #1f2833;
+  border-radius: 5px;
+  min-width: 200px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+}
+
+.submenu a {
+  display: block;
+  padding: 10px;
+  color: #f8f8f8;
+  text-decoration: none;
+}
+
+.submenu a:hover {
+  background: #45a29e;
+}
+
+/* Secciones */
+.section, .Advertencia, .sinopsis, .video {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.image-large {
+  max-width: 80%;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+
+.video-section {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  padding: 40px 20px;
+}
+
+video {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+/* Footer */
+.footer {
+  background: #1f2833;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+  color: #c5c6c7;
+}
+
+/* Botón WhatsApp */
+.whatsapp-btn {
+  display: inline-block;
+  background: #25d366; /* Verde oficial WhatsApp */
+  color: #fff;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.whatsapp-btn:hover {
+  background: #1ebc57;
+  transform: scale(1.05);
+}
+
+.video-section {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.video-section video {
+  width: 100%;
+  border-radius: 10px;
+}
